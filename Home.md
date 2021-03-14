@@ -1,10 +1,10 @@
 # Welcome to how to deploy Cloud Connector using Terraform wiki!
 
 ## Prerequisites:
-* [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2-linux.html)
+* [Install AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2-linux.html)
 * [Create Access Key and Secret Key](https://aws.amazon.com/premiumsupport/knowledge-center/create-access-key/)
 * [Install Terraform](https://learn.hashicorp.com/tutorials/terraform/install-cli)
-* 
+* [Create an account in Cloud Central](https://cloud.netapp.com/)
 
 **1.** Create a new directory and upload the files "**main.tf**", "**terraform.tf**" and "**terraform.tfvars**"  <br />
 
@@ -27,40 +27,33 @@
   <img src="https://github.com/jorgeedugona/CVOTerraForm/blob/main/images/TerraformAWSConfigure.PNG?raw=true" alt="AWS configuration"/>
 </p>
 
-**4.**   .  <br />
+**4.** Enter the AWS region, VPC-ID, Subnet-ID and Token from Cloud Central in the **"terraform.tfvars"**.  <br />
 
-###  <br />
+### Variables in terraform.tfvars <br />
 <p align="center">
-  <img src="?raw=true" alt=""/>
+  <img src="https://github.com/jorgeedugona/CVOTerraForm/blob/main/images/TerraformVariableFile1.PNG?raw=true" alt="Variables"/>
 </p>
 
 
-**5.**   .  <br />
+**5.** Initialize the terraform providers using `terraform init` command.  <br />
 
-###  <br />
+### Terraform init <br />
 <p align="center">
-  <img src="?raw=true" alt=""/>
+  <img src="https://github.com/jorgeedugona/CVOTerraForm/blob/main/images/TerraformInit.png?raw=true" alt="terraform init"/>
 </p>
 
-**6.**   .  <br />
+**6.** Check that the providers (**"AWS and NetApp Cloud Manager"**) were initialized successfully.  <br />
 
-###  <br />
+### Terraform init <br />
 <p align="center">
-  <img src="?raw=true" alt=""/>
+  <img src="https://github.com/jorgeedugona/CVOTerraForm/blob/main/images/TerraformInit1.png?raw=true" alt="Terraform init"/>
 </p>
 
-**7.**   .  <br />
+**7.** Run `terraform plan` command  <br />
 
-
-###  <br />
+### Terraform plan <br />
 <p align="center">
-  <img src="?raw=true" alt=""/>
-</p>
-
-
-###  <br />
-<p align="center">
-  <img src="?raw=true" alt=""/>
+  <img src="https://github.com/jorgeedugona/CVOTerraForm/blob/main/images/TerraformPlan.png?raw=true" alt="Terraform plan"/>
 </p>
 
 **8.**   .  <br />
