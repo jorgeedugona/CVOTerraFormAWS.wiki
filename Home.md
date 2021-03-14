@@ -49,73 +49,30 @@
   <img src="https://github.com/jorgeedugona/CVOTerraForm/blob/main/images/TerraformInit1.png?raw=true" alt="Terraform init"/>
 </p>
 
-**7.** Run `terraform plan` command  <br />
+**7.** Run `terraform plan` command.  <br />
 
 ### Terraform plan <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/CVOTerraForm/blob/main/images/TerraformPlan.png?raw=true" alt="Terraform plan"/>
 </p>
 
-**8.**   .  <br />
+**8.** Run `terraform apply` command.  <br />
 
-###  <br />
+### Terraform apply <br />
 <p align="center">
-  <img src="?raw=true" alt=""/>
+  <img src="https://github.com/jorgeedugona/CVOTerraForm/blob/main/images/TerraformApply.png?raw=true" alt=""/>
 </p>
 
-**9.**   .  <br />
+**9.** Enter **YES** to accept the deployment.  <br />
 
-
-###  <br />
+### Terraform apply <br />
 <p align="center">
-  <img src="?raw=true" alt=""/>
+  <img src="https://github.com/jorgeedugona/CVOTerraForm/blob/main/images/TerraformApply1.png?raw=true" alt=""/>
 </p>
 
-**10.**   .  <br />
+**10.** Wait until the deployment is finished, it usually takes 5-6mins. If this takes longer its likely to do with networking connectivity. Make sure that the subnet where the Cloud Connector is being deployed has internet outbound connectivity - check this [Link](https://docs.netapp.com/us-en/occm/reference_networking_cloud_manager.html#endpoints-to-manage-resources-in-aws) for further details. if the deployment fails due to networking issues you would need to delete the VM manually and then run `terraform destroy` command as it is explain in this page XXXXXXXXX .  <br />
 
-###  <br />
+### Deployment completed <br />
 <p align="center">
-  <img src="?raw=true" alt=""/>
+  <img src="https://github.com/jorgeedugona/CVOTerraForm/blob/main/images/TerraformApply2.png?raw=true" alt=""/>
 </p>
-
-**11.**   .  <br />
-
-
-###  <br />
-<p align="center">
-  <img src="?raw=true" alt=""/>
-</p>
-
-**12.**   .  <br />
-
-
-###  <br />
-<p align="center">
-  <img src="?raw=true" alt=""/>
-</p>
-
-**13.**   .  <br />
-
-
-###  <br />
-<p align="center">
-  <img src="?raw=true" alt=""/>
-</p>
-
-**14.**   .  <br />
-
-
-###  <br />
-<p align="center">
-  <img src="?raw=true" alt=""/>
-</p>
-
-**15.**   .  <br />
-
-###  <br />
-<p align="center">
-  <img src="?raw=true" alt=""/>
-</p>
-
-**16.**   .  <br />
-
