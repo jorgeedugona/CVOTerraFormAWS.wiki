@@ -1,5 +1,3 @@
-# Welcome to how to deploy Cloud Connector using Terraform wiki!
-
 ## Prerequisites:
 * [Install AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2-linux.html)
 * [Create Access Key and Secret Key](https://aws.amazon.com/premiumsupport/knowledge-center/create-access-key/)
