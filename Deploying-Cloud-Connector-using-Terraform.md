@@ -68,7 +68,7 @@
   <img src="https://github.com/jorgeedugona/CVOTerraForm/blob/main/images/TerraformApply1.png?raw=true" alt=""/>
 </p>
 
-**10.** Wait until the deployment is finished, it usually takes 5-6mins. If this takes longer its likely to do with networking connectivity. Make sure that the subnet where the Cloud Connector is being deployed has internet outbound connectivity - check this [Link](https://docs.netapp.com/us-en/occm/reference_networking_cloud_manager.html#endpoints-to-manage-resources-in-aws) for further details. if the deployment fails due to networking issues you would need to delete the VM manually and then run `terraform destroy` command as it is explain in this page XXXXXXXXX .  <br />
+**10.** Wait until the deployment is finished, it usually takes 5-6mins. If this takes longer its likely to do with networking connectivity. Make sure that the subnet where the Cloud Connector is being deployed has internet outbound connectivity - check this [Link](https://docs.netapp.com/us-en/occm/reference_networking_cloud_manager.html#endpoints-to-manage-resources-in-aws) for further details. if the deployment fails due to networking issues you would need to delete the VM manually and then run `terraform destroy` command as it is explain in [Page number 2](https://github.com/jorgeedugona/CVOTerraForm/wiki/Destroying-Cloud-Manager-Connector).  <br />
 
 ### Deployment completed <br />
 <p align="center">
