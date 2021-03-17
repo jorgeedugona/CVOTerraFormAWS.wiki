@@ -1,18 +1,11 @@
-**1.**  Run the `terraform destroy`.  <br />
+**1.**  Run the `terraform destroy` command.  <br />
 
-###  <br />
+### Terraform destroy <br />
 <p align="center">
-  <img src="?raw=true" alt=""/>
+  <img src="https://github.com/jorgeedugona/CVOTerraForm/blob/main/images/TerraformDestroy.png?raw=true" alt="Terraform destroy"/>
 </p>
 
-**2.**  Enter **Yes** to confirm the deletion of the environment.  <br />
-
-###  <br />
-<p align="center">
-  <img src="?raw=true" alt=""/>
-</p>
-
-**3.**  Make sure that the deployment was deleted.  <br />
+**2.**  Enter **Yes** to confirm the deletion of the environment and make sure that the deployment was completed.  <br /> <br />
 
 ### Terraform destroy <br />
 <p align="center">
